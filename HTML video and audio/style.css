@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: darkmagenta;
+}
+
+p:hover {
+    color: red;
+    cursor: pointer;
+}
+
+h2 {
+    color: darkmagenta;
+}
+
+video {
+    border-radius: 40px;
+}
+
+.one {
+    background-color: lime;
+    padding: 8px;
+}
+
+.two {
+    background-color: lightcoral;
+    padding-top: 10px;
+}
+
+.box {
+    border: solid black 2px;
+    margin: 10px;
+    background-color: aqua;
+}
+
+.color {
+    color: white;
+}
+
+button{
+    width: 100px;
+    height: 25px;
+    color: red;
+}
+
+audio{
+    border: 5px solid black;
+    padding: 20px;
+    background-color: white;
+
+}
+
+h1:hover{
+    color: black;
+    cursor: pointer;
+} 
+h1{
+    color: red;
+}
+
+body:hover{
+    cursor: pointer;
+}
